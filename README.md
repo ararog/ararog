@@ -24,7 +24,7 @@ Terraform, TeamCity, Octopus Deploy, Docker, Jenkins, GitHub Actions, Splunk, Sp
 
 ## Open source projects
 
-Deboa, uGET, Paya, caramelo, easyhttpmock, vetis, sophia, Verbo and Timeago
+Deboa, uGET, Paya, tackle, caramelo, easyhttpmock, vetis, sophia, Verbo and Timeago
 
 <!---
 ararog/ararog is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
