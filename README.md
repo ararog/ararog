@@ -12,7 +12,7 @@ Some of my work is done in batches improving areas in common between each reposi
 
 ## Open source projects
 
-Deboa, uGET, Paya, Tackle, Oka, Caramelo, EasyHttpMock, VeTiS, sophia, Verbo and Timeago
+Deboa, uGET, Paya, Tackle, Oka, Caramelo, EasyHttpMock, VeTiS, Verbo and Timeago
 
 <!---
 ararog/ararog is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
