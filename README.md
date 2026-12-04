@@ -2,25 +2,13 @@
 
 I'm a software engineer with more than 20 years experience.
 
-## My skills
+Under my user handle, you find several different projects, from unit testing library to a multi tier caching engine.
 
-I can classify my skills in different areas, from mobile, to backend and devops.
+Some projects are actively maintained, others are still in experimental phase.
 
-### Languages
+I strongly invite you to navigate over each repository and find the one which fits better your needs.
 
-Typescript, Javascript, Golang, Rust, Python, PHP, C#, Java and Perl 
-
-### Mobile
-
-Xamarin, Android, iOS, React Native
-
-### Cloud
-
-AWS and GCP
-
-### DevOps
-
-Terraform, TeamCity, Octopus Deploy, Docker, Jenkins, GitHub Actions, Splunk, Spinnaker, Kubernetes, Prometheus, Grafana and Itsio
+Some of my work is done in batches improving areas in common between each repository, if you don’t like feed flooding, please think twice before follow my profile.
 
 ## Open source projects
 
